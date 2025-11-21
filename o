@@ -1,0 +1,12 @@
+
+Composer klassining konstruktorini (__init__) chaqiradi.
+
+"Ludvig van Beethoven" → name ga yoziladi
+
+1770 → dob ga yoziladi
+
+"Germany" → country ga yoziladi
+
+Obyekt yaratilgani uchun:
+
+bu Composer klassidan yaratilgan yangi obyekt.
